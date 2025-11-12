@@ -1,0 +1,7 @@
+
+> backend@0.0.0 start
+> node ./bin/www
+
+[dotenv@17.2.3] injecting env (1) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Error acquiring client Error: connect ECONNREFUSED 127.0.0.1:5432
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
